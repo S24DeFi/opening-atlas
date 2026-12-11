@@ -2,7 +2,7 @@
 
 A lamplit 3D chessboard that names every opening as you play it.
 
-[![Opening Atlas demo: the Najdorf Sicilian plays out, the board turns, and a postcard is made](demo.gif)](demo.mp4)
+[![Opening Atlas demo: the Najdorf Sicilian plays out, the board turns, the compass brings it home, and a postcard is made](demo.gif)](demo.mp4)
 
 **[Play it on Claude](https://claude.ai/artifact/RJ23SmkZ6K1orkKPHZCvCv)** · [Full-quality demo video](demo.mp4) · by [Andre Spencer](https://www.linkedin.com/in/andredspencer)
 
@@ -15,6 +15,7 @@ Every chess game starts on a mapped road. Opening Atlas puts 3,177 named opening
 - **An atlas card.** It shows the opening's name and ECO code, how many named lines lie ahead, the roads from here, and the named openings you passed on the way.
 - **Famous roads, one tap.** Najdorf Sicilian, Italian Game, Ruy Lopez, Queen's Gambit Declined, Caro-Kann, King's Indian, London System.
 - **A postcard to keep.** Any position becomes a 4:5 image with the board, the opening's name, its ECO stamp and the moves.
+- **A compass.** The pale end of the needle always points to White's side, however far you turn the board. Press it to come home.
 - **Off the map.** Leave the named lines and the atlas tells you where you left them. The rest is your own game.
 
 It works with a mouse or a finger: tap a piece then a square, pick a road, drag to turn the board, scroll or pinch to lean in.
