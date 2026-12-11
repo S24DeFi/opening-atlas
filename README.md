@@ -53,4 +53,8 @@ Any modern browser with WebGL will do.
 - [three.js](https://threejs.org), MIT
 - Typefaces: Newsreader and Instrument Sans, SIL Open Font License
 
+## License
+
+[MIT](LICENSE) © 2026 Andre Spencer. Bundled and linked third-party work keeps its own terms; see [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
+
 Made by Andre Spencer, built in conversation with [Claude](https://claude.ai).
