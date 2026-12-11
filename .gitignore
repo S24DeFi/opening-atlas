@@ -1,0 +1,3 @@
+# Raw screen recordings stay local; demo.mp4 is the compressed copy
+*.mov
+.DS_Store
