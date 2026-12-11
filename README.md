@@ -4,7 +4,7 @@ A lamplit 3D chessboard that names every opening as you play it.
 
 [![Opening Atlas demo: the Najdorf Sicilian plays out, the board turns, the compass brings it home, and a postcard is made](demo.gif)](demo.mp4)
 
-**[Play it on Claude](https://claude.ai/artifact/RJ23SmkZ6K1orkKPHZCvCv)** · [Full-quality demo video](demo.mp4) · by [Andre Spencer](https://www.linkedin.com/in/andredspencer)
+**[Play it on Claude](https://claude.ai/artifact/RJ23SmkZ6K1orkKPHZCvCv)** · [Case study](CASE-STUDY.md) · [Full-quality demo video](demo.mp4) · by [Andre Spencer](https://www.linkedin.com/in/andredspencer)
 
 ## What it is
 
